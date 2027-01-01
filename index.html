@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#faf9f6">
+  <meta name="theme-color" content="#fdfdfd">
   <meta name="description" content="Dingxuan Zhang is a computer science undergraduate at the University of Michigan interested in ML systems, distributed training, and LLM inference.">
   <title>Dingxuan Zhang | ML Systems</title>
   <link rel="stylesheet" href="style.css">
@@ -20,18 +20,29 @@
     <div class="wrap bar">
       <a class="brand" href="#top" aria-label="Dingxuan Zhang, home"><span class="monogram" aria-hidden="true">dz</span><span>Dingxuan Zhang</span></a>
       <nav aria-label="Main navigation">
-        <a href="#about">About</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#experience">Experience</a>
-        <a class="cv" href="resume.pdf">Résumé <span aria-hidden="true">↗</span></a>
+        <a href="#news">News</a>
+        <a href="#experience">Experiences</a>
+        <a href="#publications">Publications</a>
+        <a href="#education">Education</a>
+        <a href="#awards">Awards</a>
+        <a href="#skills">Skills</a>
       </nav>
+      <a class="cv" href="resume.pdf">CV <span aria-hidden="true">↗</span></a>
     </div>
   </header>
   <main id="main" class="wrap">
     <section class="hero" id="about" aria-labelledby="name">
+      <img class="portrait" src="avatar.png" width="1254" height="1254" alt="Dingxuan Zhang">
       <div class="intro">
-        <p class="location"><span aria-hidden="true"></span> Ann Arbor, Michigan</p>
         <h1 id="name">Dingxuan Zhang</h1>
-        <p class="lead">Computer science undergraduate at the <strong>University of Michigan</strong> and research assistant advised by <strong>Prof. Ang Chen</strong>.</p>
-        <p class="interests">I study how computer systems run machine learning workloads, with a focus on efficient distributed training and LLM inference.</p>
+        <p class="affiliation">Undergraduate @ UMich &amp; SJTU</p>
+        <p class="location">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+          Ann Arbor, Michigan, USA
+        </p>
         <div class="social">
           <a href="mailto:dingxuan@umich.edu"><svg aria-hidden="true"><use href="#mail"/></svg>Email</a>
           <a href="https://github.com/Jayceon-3"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a>
@@ -39,16 +50,103 @@
           <a href="https://orcid.org/0009-0000-6964-7759"><svg aria-hidden="true"><use href="#orcid"/></svg>ORCID</a>
         </div>
       </div>
-      <figure class="plate">
-        <div class="drawing" role="img" aria-label="An exploded view of a machine learning system, from workload tiles through runtime scheduling to hardware.">
-          <img src="assets/system-layers.png" width="880" height="520" alt="">
-          <span class="label workload">Workload</span><span class="label runtime">Runtime</span><span class="label hardware">Hardware</span>
-        </div>
-        <figcaption><span>The ML systems stack</span><span class="scale" aria-hidden="true"></span></figcaption>
-      </figure>
+      <div class="bio">
+        <p>
+          I’m pursuing a B.S.E. in Computer Science at the
+          <a class="school" href="https://umich.edu/"><span><img src="assets/umich.ico" alt="">University</span> of Michigan</a>
+          and a B.S. in Electrical and Computer Engineering at
+          <a class="school" href="https://en.sjtu.edu.cn/"><span><img src="assets/sjtu.png" alt="">Shanghai</span> Jiao Tong University</a>.
+        </p>
+        <p>
+          I’m a research assistant at Michigan, advised by
+          <a href="https://web.eecs.umich.edu/~chenang/">Prof. Ang Chen</a>.
+          I’m also reproducing <a href="https://github.com/Jayceon-3/sarathi-nano-vllm">Sarathi on nano-vLLM</a>
+          and building <a href="https://github.com/Jayceon-3/easy-greatlakes">Easy-GreatLakes</a>,
+          a tool for requesting GPUs and connecting to compute nodes directly from VS Code.
+        </p>
+        <p>
+          Previously, I worked with <a href="https://www.cs.sjtu.edu.cn/~lijie/index.html">Prof. Jie Li</a> at SJTU.
+          My <a href="#publications">earlier research</a> explored client selection and backdoor attacks in federated learning,
+          as well as how coding agents can recover from failed actions by breaking them into smaller steps.
+        </p>
+        <p class="interests">
+          My research interests lie in <strong>machine learning systems (MLSys)</strong>, particularly computer architecture for ML,
+          reliable distributed training, and efficient LLM inference.
+          <em>How can an inference server handle a long prompt without slowing down the responses it’s already generating?</em>
+        </p>
+      </div>
     </section>
+
+    <section class="block" id="news" aria-labelledby="news-title">
+      <h2 id="news-title">News</h2>
+      <ul class="updates">
+        <li>
+          <time datetime="2026-12">Dec 2026</time>
+          <p>I joined the University of Michigan as a research assistant, advised by
+            <a href="https://web.eecs.umich.edu/~chenang/">Prof. Ang Chen</a>.</p>
+        </li>
+        <li id="projects">
+          <time datetime="2026-12">Dec 2026</time>
+          <p>In <a href="https://github.com/Jayceon-3/agentic-real2sim">Agentic Real2Sim</a>,
+            keeping the model in memory gave a 2.6× speedup across three consecutive cabinet reconstructions.</p>
+        </li>
+        <li>
+          <time datetime="2026-11">Nov 2026</time>
+          <p>I started building <a href="https://github.com/Jayceon-3/easy-greatlakes">Easy-GreatLakes</a>,
+            a VS Code extension and CLI for managing Slurm jobs and connecting to GPU nodes.</p>
+        </li>
+        <li>
+          <time datetime="2026-10">Oct 2026</time>
+          <p>I began reproducing <a href="https://github.com/Jayceon-3/sarathi-nano-vllm">Sarathi on nano-vLLM</a>
+            to measure how chunked prefill affects token latency.</p>
+        </li>
+        <li>
+          <time datetime="2026-09">Sep 2026</time>
+          <p>I started my Computer Science degree at the University of Michigan in Ann Arbor.</p>
+        </li>
+        <li>
+          <time datetime="2026-09">Sep 2026</time>
+          <p>I co-developed <a href="https://github.com/sgtlyz/Considea">Considea</a>,
+            a platform that helps teams brainstorm and refine ideas with AI agents.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="block" id="experience" aria-labelledby="experience-title">
+      <h2 id="experience-title">Experiences</h2>
+      <article class="entry">
+        <img src="assets/umich.ico" alt="">
+        <div>
+          <h3>University of Michigan</h3>
+          <p class="position">
+            <span>Research Assistant · Advised by <a href="https://web.eecs.umich.edu/~chenang/">Prof. Ang Chen</a></span>
+            <span class="dates">Dec 2026 – Present</span>
+          </p>
+        </div>
+      </article>
+      <article class="entry">
+        <img src="assets/sjtu.png" alt="">
+        <div>
+          <h3>Shanghai Jiao Tong University</h3>
+          <p class="position">
+            <span>Research Assistant · Advised by <a href="https://www.cs.sjtu.edu.cn/~lijie/index.html">Prof. Jie Li</a></span>
+            <span class="dates">Jun 2025 – Jul 2026</span>
+          </p>
+          <p class="position">
+            <span>Teaching Assistant</span>
+            <span class="dates">Sep 2025 – Dec 2026</span>
+          </p>
+          <ul class="courses">
+            <li>ECE 2800J · Programming and Data Structures</li>
+            <li>ENGR 1000J · Intro to Engineering</li>
+            <li>ENGR 1510J · Accelerated Intro to Computers and Programming</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
     <section class="block" id="publications" aria-labelledby="papers-title">
-      <div class="section-head"><h2 id="papers-title">Publications</h2><span class="rule"></span><span class="meta">2026</span></div>
+      <h2 id="papers-title">Publications</h2>
       <article class="paper">
         <div class="venue"><b>PRICAI</b><span>2026</span></div>
         <div><p class="role">First author</p><h3>Adaptive Skill Granularity for Coding Agents: Runtime Routing and Macro-to-Micro Recovery</h3><p>I designed a router that lets coding agents switch from coarse skills to finer steps after a failure, then evaluated task success and token use.</p></div>
@@ -62,29 +160,52 @@
         <div><p class="role">Third author</p><h3>GFLAgent: Green Federated Learning Agent for Asynchronous Client Selection</h3><p>I tested LLM-driven client selection under uneven data distributions, slow clients, and client failures.</p></div>
       </article>
     </section>
-    <section class="block" id="projects" aria-labelledby="projects-title">
-      <div class="section-head"><h2 id="projects-title">Selected projects</h2><span class="rule"></span></div>
-      <div class="projects">
-        <a href="https://github.com/Jayceon-3/easy-greatlakes"><span class="project-kind">HPC tooling</span><h3>Easy-GreatLakes <span>↗</span></h3><p>A VS Code extension and CLI for requesting Slurm GPU nodes and opening a remote workspace on the cluster.</p></a>
-        <a href="https://github.com/Jayceon-3/sarathi-nano-vllm"><span class="project-kind">LLM inference</span><h3>Sarathi on nano-vLLM <span>↗</span></h3><p>An ongoing reproduction that traces how chunked prefill affects decode latency under changing request loads.</p></a>
-        <a href="https://github.com/Jayceon-3/agentic-real2sim"><span class="project-kind">3D reconstruction</span><h3>Agentic Real2Sim <span>↗</span></h3><p>Integrated SAM 3D Objects into AHa-3D. Reusing the loaded model sped up three consecutive cabinet reconstructions by 2.6×.</p></a>
-        <a href="https://github.com/sgtlyz/Considea"><span class="project-kind">Agent workflows</span><h3>Considea <span>↗</span></h3><p>A team ideation platform I co-developed with Python workflow orchestration, Node.js agent services, and PostgreSQL.</p></a>
-      </div>
+
+    <section class="block" id="education" aria-labelledby="education-title">
+      <h2 id="education-title">Education</h2>
+      <article class="entry">
+        <img src="assets/umich.ico" alt="">
+        <div>
+          <h3>University of Michigan</h3>
+          <p>B.S.E. in Computer Science</p>
+          <p class="details">Ann Arbor, MI, USA · GPA 4.0/4.0</p>
+        </div>
+        <span class="dates">Sep 2026 – Present</span>
+      </article>
+      <article class="entry">
+        <img src="assets/sjtu.png" alt="">
+        <div>
+          <h3>Shanghai Jiao Tong University</h3>
+          <p>B.S. in Electrical and Computer Engineering</p>
+          <p class="details">Shanghai, China · GPA 3.78/4.0 · Major GPA 3.83/4.0</p>
+        </div>
+        <span class="dates">Sep 2024 – Present</span>
+      </article>
     </section>
-    <section class="block" id="experience" aria-labelledby="experience-title">
-      <div class="section-head"><h2 id="experience-title">Experience &amp; education</h2><span class="rule"></span></div>
-      <div class="history">
-        <div><h3>Research &amp; teaching</h3>
-          <div class="entry"><span class="meta">Dec 2026 – present</span><h4>Research Assistant</h4><p>University of Michigan · Prof. Ang Chen</p></div>
-          <div class="entry"><span class="meta">Jun 2025 – Jul 2026</span><h4>Research Assistant</h4><p>Shanghai Jiao Tong University · Prof. Jie Li</p></div>
-          <div class="entry"><span class="meta">Sep 2025 – Dec 2026</span><h4>Teaching Assistant</h4><p>SJTU Global College · Programming and Data Structures, Intro to Engineering, and Accelerated Intro to Computers and Programming.</p></div>
-        </div>
-        <div><h3>Education</h3>
-          <div class="entry"><span class="meta">Sep 2026 – present</span><h4>University of Michigan</h4><p>B.S.E. in Computer Science · GPA 4.0/4.0</p></div>
-          <div class="entry"><span class="meta">Sep 2024 – present</span><h4>Shanghai Jiao Tong University</h4><p>B.S. in Electrical and Computer Engineering · Ranked 24 of 331 in my cohort.</p></div>
-          <div class="entry"><span class="meta">2025–2026</span><h4>National Scholarship</h4><p>National Scholarship for Undergraduate Students</p></div>
-        </div>
-      </div>
+
+    <section class="block" id="awards" aria-labelledby="awards-title">
+      <h2 id="awards-title">Awards &amp; Honors</h2>
+      <ul class="updates">
+        <li><span class="dates">2025–2026</span>National Scholarship for Undergraduate Students</li>
+        <li><span class="dates">2026</span>MCM/ICM · Meritorious Winner</li>
+        <li><span class="dates">2024–2025</span>SJTU Excellent Undergraduate Scholarship</li>
+        <li><span class="dates">2025</span>Best Innovation Award in Design Expo</li>
+        <li><span class="dates">2025</span>CUMCM · Provincial Second Prize</li>
+        <li><span class="dates">2025</span>University Physics Competition · Silver Medal</li>
+        <li><span class="dates">2024</span>University Physics Competition · Bronze Medal</li>
+      </ul>
+    </section>
+
+    <section class="block" id="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">Skills</h2>
+      <dl class="skills">
+        <dt>Programming</dt>
+        <dd>C/C++, Python, Bash, JavaScript, MATLAB</dd>
+        <dt>ML Systems</dt>
+        <dd>PyTorch, CUDA toolchain, FlashAttention, nano-vLLM, LLM inference profiling</dd>
+        <dt>Systems &amp; Infrastructure</dt>
+        <dd>Linux, Slurm, SSH, Docker, Git, WSL, RDMA</dd>
+      </dl>
     </section>
   </main>
   <footer class="wrap"><span>Dingxuan Zhang</span><a href="mailto:dingxuan@umich.edu">dingxuan@umich.edu</a><a href="#top">Back to top ↑</a></footer>
